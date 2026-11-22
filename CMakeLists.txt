@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.8)
 project(WorldAntonio)
 
-# Exige o padrão C++17 conforme solicitado
+# Exige o padrão C++17 para todos os executáveis do pacote
 if(NOT CMAKE_CXX_STANDARD)
   set(CMAKE_CXX_STANDARD 17)
   set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -21,7 +21,9 @@ find_package(tf2 REQUIRED)
 find_package(tf2_ros REQUIRED)
 find_package(tf2_geometry_msgs REQUIRED)
 
-# Cria o executável do nó explorador
+# =========================================================================
+# EXECUTÁVEL 1: Nó Explorador Autônomo (explorer_node)
+# =========================================================================
 add_executable(explorer_node src/explorer_node.cpp)
 
 ament_target_dependencies(explorer_node
@@ -34,9 +36,21 @@ ament_target_dependencies(explorer_node
   tf2_geometry_msgs
 )
 
-# Instala o executável para ser encontrado pelo ros2 run
+# =========================================================================
+# EXECUTÁVEL 2: Nó Conversor de Mapa TXT -> PGM/YAML (map_converter_node)
+# =========================================================================
+add_executable(map_converter_node src/map_converter_node.cpp)
+
+ament_target_dependencies(map_converter_node
+  rclcpp
+)
+
+# =========================================================================
+# INSTALAÇÃO DOS EXECUTÁVEIS NO WORKSPACE
+# =========================================================================
 install(TARGETS
   explorer_node
+  map_converter_node
   DESTINATION lib/${PROJECT_NAME}
 )
 

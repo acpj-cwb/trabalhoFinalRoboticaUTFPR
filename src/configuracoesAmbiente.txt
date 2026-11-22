@@ -1,8 +1,8 @@
 //No terminal 1
 
-export TURTLEBOT3_MODEL=waffle
-
 cd .gazebo/models/bookstore/
+
+export TURTLEBOT3_MODEL=waffle
 
 export GAZEBO_MODEL_PATH=/home/acpj/.gazebo/models/bookstore/models/
 
