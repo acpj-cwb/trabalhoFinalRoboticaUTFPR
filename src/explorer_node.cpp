@@ -2,8 +2,8 @@
  * Projeto: WorldAntonio
  * Descrição: Nó ROS 2 Humble para exploração autônoma do mundo AWS Bookstore
  *            utilizando Coverage-Based Frontier Exploration, Grade de Ocupação,
- *            Processo de Decisão de Markov (MDP), Balanceamento Exploration/Exploitation
- *            e limite global de tempo para encerramento seguro.
+ *            Processo de Decisão de Markov (MDP), Balanceamento Exploration/Exploitation,
+ *            Blacklist de fronteiras inalcançáveis e limite global de tempo.
  */
 
 #include <rclcpp/rclcpp.hpp>
@@ -23,11 +23,14 @@
 #include <random>
 #include <algorithm>
 #include <limits>
+#include <map>
+#include <utility>
 
 // =========================================================================
-// VARIÁVEL GLOBAL DE PRAZO MÁXIMO DE EXPLORAÇÃO (EM MINUTOS)
+// VARIÁVEIS GLOBAIS DE CONFIGURAÇÃO DE ENCERRAMENTO E TOLERÂNCIA
 // =========================================================================
-constexpr int TEMPO_MAXIMO_EXPLORACAO_MINUTOS = 60;
+constexpr int TEMPO_MAXIMO_EXPLORACAO_MINUTOS = 60; // Prazo máximo de segurança (minutos)
+constexpr int MAX_TENTATIVAS_FRONTEIRA = 2;        // Máximo de falhas antes de ir para a blacklist
 
 // Estrutura que representa uma célula candidata de fronteira
 struct Fronteira {
@@ -69,10 +72,11 @@ public:
         caminho_mapa_ = pasta_base + "mapa_world_antonio.txt";
         caminho_log_  = pasta_base + "log_exploracao.txt";
 
-        // Abre o arquivo de LOG e registra a hora de início e o prazo configurado
+        // Abre o arquivo de LOG e registra a hora de início e os parâmetros configurados
         arquivo_log_.open(caminho_log_, std::ios::out | std::ios::trunc);
-        registrarLog("INICIO DA EXPLORACAO - Sistema WorldAntonio iniciado. Prazo maximo definido: " +
-                     std::to_string(TEMPO_MAXIMO_EXPLORACAO_MINUTOS) + " minutos.");
+        registrarLog("INICIO DA EXPLORACAO - Sistema WorldAntonio iniciado. Prazo maximo: " +
+                     std::to_string(TEMPO_MAXIMO_EXPLORACAO_MINUTOS) + " min | Limite tentativas/fronteira: " +
+                     std::to_string(MAX_TENTATIVAS_FRONTEIRA) + ".");
 
         // --- COMUNICAÇÃO ROS 2 (Publishers e Subscribers) ---
         pub_vel_ = this->create_publisher<geometry_msgs::msg::Twist>("/cmd_vel", 10);
@@ -92,8 +96,8 @@ public:
         std::random_device rd;
         gerador_aleatorio_ = std::mt19937(rd());
 
-        RCLCPP_INFO(this->get_logger(), "No WorldAntonio iniciado! Tempo limite configurado: %d minutos.",
-                    TEMPO_MAXIMO_EXPLORACAO_MINUTOS);
+        RCLCPP_INFO(this->get_logger(), "No WorldAntonio iniciado! Blacklist ativa (max %d tentativas) e prazo de %d min.",
+                    MAX_TENTATIVAS_FRONTEIRA, TEMPO_MAXIMO_EXPLORACAO_MINUTOS);
     }
 
     ~WorldAntonioExplorer() {
@@ -131,14 +135,19 @@ private:
     std::vector<int> grade_interna_; // -1: desconhecido, 0: livre, 1: obstáculo
     std::vector<int> grade_inflada_; // 0: navegável pelo corpo do robô, 1: bloqueado
 
-    // --- VARIÁVEIS DO MDP ---
+    // --- VARIÁVEIS DO MDP E BLACKLIST ---
     double fator_desconto_gamma_;
     double epsilon_exploracao_;
     bool tem_objetivo_ = false;
     double objetivo_x_ = 0.0;
     double objetivo_y_ = 0.0;
+    int objetivo_gx_ = -1;
+    int objetivo_gy_ = -1;
     int ciclos_no_mesmo_objetivo_ = 0;
     std::mt19937 gerador_aleatorio_;
+
+    // Mapa que armazena quantas vezes cada célula (gx, gy) falhou em ser alcançada
+    std::map<std::pair<int, int>, int> tentativas_fronteira_;
 
     // --- ARQUIVOS E ROS 2 ---
     std::string caminho_mapa_;
@@ -148,6 +157,56 @@ private:
     rclcpp::Subscription<sensor_msgs::msg::LaserScan>::SharedPtr sub_scan_;
     rclcpp::Subscription<nav_msgs::msg::Odometry>::SharedPtr sub_odom_;
     rclcpp::TimerBase::SharedPtr timer_controle_;
+
+    // =========================================================================
+    // GERENCIAMENTO DA BLACKLIST DE FRONTEIRAS INALCANÇÁVEIS
+    // =========================================================================
+    void registrarFalhaObjetivoAtual(const std::string& motivo_falha) {
+        if (!tem_objetivo_ || objetivo_gx_ < 0 || objetivo_gy_ < 0) return;
+
+        // Incrementa a contagem de falhas na célula alvo e em uma pequena vizinhança (raio 3 células = 30cm)
+        // para evitar que o robô selecione uma célula vizinha exatamente no mesmo gargalo.
+        int raio_penalidade = 3;
+        int tentativas_no_centro = 0;
+
+        for (int dy = -raio_penalidade; dy <= raio_penalidade; ++dy) {
+            for (int dx = -raio_penalidade; dx <= raio_penalidade; ++dx) {
+                int nx = objetivo_gx_ + dx;
+                int ny = objetivo_gy_ + dy;
+                if (nx >= 0 && nx < largura_grade_ && ny >= 0 && ny < altura_grade_) {
+                    auto chave = std::make_pair(nx, ny);
+                    tentativas_fronteira_[chave]++;
+                    if (dx == 0 && dy == 0) {
+                        tentativas_no_centro = tentativas_fronteira_[chave];
+                    }
+                }
+            }
+        }
+
+        if (tentativas_no_centro >= MAX_TENTATIVAS_FRONTEIRA) {
+            RCLCPP_WARN(this->get_logger(),
+                        "[BLACKLIST] Fronteira (%.2f, %.2f) bloqueada apos %d falhas (%s).",
+                        objetivo_x_, objetivo_y_, tentativas_no_centro, motivo_falha.c_str());
+            registrarLog("BLACKLIST: Fronteira (" + std::to_string(objetivo_x_) + ", " +
+                         std::to_string(objetivo_y_) + ") descartada permanentemente apos " +
+                         std::to_string(tentativas_no_centro) + " tentativas (" + motivo_falha + ").");
+        } else {
+            RCLCPP_INFO(this->get_logger(),
+                        "[MDP] Falha %d/%d ao alcancar fronteira (%.2f, %.2f) (%s).",
+                        tentativas_no_centro, MAX_TENTATIVAS_FRONTEIRA,
+                        objetivo_x_, objetivo_y_, motivo_falha.c_str());
+        }
+
+        tem_objetivo_ = false;
+    }
+
+    bool estaNaBlacklist(int gx, int gy) const {
+        auto it = tentativas_fronteira_.find(std::make_pair(gx, gy));
+        if (it != tentativas_fronteira_.end()) {
+            return it->second >= MAX_TENTATIVAS_FRONTEIRA;
+        }
+        return false;
+    }
 
     // =========================================================================
     // PROCEDIMENTO DE ENCERRAMENTO SEGURO (Para robô, salva mapa, fecha log)
@@ -183,7 +242,7 @@ private:
     }
 
     // =========================================================================
-    // FUNÇÃO DE LOG COM DATA E HORA
+    // FUNÇÃO DE LOG COM DATA E HORA (Requisito 5)
     // =========================================================================
     std::string obterTimestampAtual() {
         auto agora = std::chrono::system_clock::now();
@@ -352,13 +411,18 @@ private:
     }
 
     // =========================================================================
-    // DETECÇÃO DE FRONTEIRAS E AVALIAÇÃO POR MDP (Coverage-Based Frontier)
+    // DETECÇÃO DE FRONTEIRAS E AVALIAÇÃO POR MDP (Ignorando a Blacklist)
     // =========================================================================
     std::vector<Fronteira> detectarFronteirasMDP() {
         std::vector<Fronteira> fronteiras;
 
         for (int y = 2; y < altura_grade_ - 2; ++y) {
             for (int x = 2; x < largura_grade_ - 2; ++x) {
+                // Ignora imediatamente células que atingiram o limite de falhas na Blacklist
+                if (estaNaBlacklist(x, y)) {
+                    continue;
+                }
+
                 int idx = indiceGrade(x, y);
 
                 if (grade_interna_[idx] == 0 && grade_inflada_[idx] == 0) {
@@ -401,7 +465,7 @@ private:
     bool selecionarProximaFronteira() {
         std::vector<Fronteira> fronteiras = detectarFronteirasMDP();
         if (fronteiras.empty()) {
-            return false;
+            return false; // Nenhuma fronteira válida (todas cobertas ou na blacklist)
         }
 
         std::sort(fronteiras.begin(), fronteiras.end(), [](const Fronteira& a, const Fronteira& b) {
@@ -433,6 +497,8 @@ private:
 
         objetivo_x_ = escolhida.wx;
         objetivo_y_ = escolhida.wy;
+        objetivo_gx_ = escolhida.gx;
+        objetivo_gy_ = escolhida.gy;
         tem_objetivo_ = true;
         ciclos_no_mesmo_objetivo_ = 0;
         return true;
@@ -444,7 +510,7 @@ private:
     void cicloDecisaoMDP() {
         if (exploracao_encerrada_) return;
 
-        // 0. VERIFICAÇÃO DO PRAZO LIMITE GLOBAL (60 minutos)
+        // 0. VERIFICAÇÃO DO PRAZO LIMITE GLOBAL
         auto agora = std::chrono::steady_clock::now();
         auto tempo_decorrido_min = std::chrono::duration_cast<std::chrono::minutes>(agora - tempo_inicio_exploracao_).count();
 
@@ -480,7 +546,11 @@ private:
                 }
             }
 
-            tem_objetivo_ = false;
+            // Se havia um objetivo ativo e o caminho foi bloqueado por um obstáculo, contabiliza falha
+            if (tem_objetivo_) {
+                registrarFalhaObjetivoAtual("caminho bloqueado por obstaculo");
+            }
+
             pub_vel_->publish(cmd);
             return;
         } else {
@@ -491,11 +561,17 @@ private:
         ciclos_no_mesmo_objetivo_++;
         double dist_objetivo = std::hypot(objetivo_x_ - robo_x_, objetivo_y_ - robo_y_);
 
-        if (!tem_objetivo_ || dist_objetivo < 0.30 || ciclos_no_mesmo_objetivo_ > 75) {
+        // Verifica se excedeu o tempo limite (75 ciclos * 200ms = 15 segundos) para atingir a meta atual
+        if (tem_objetivo_ && ciclos_no_mesmo_objetivo_ > 75) {
+            registrarFalhaObjetivoAtual("tempo limite excedido para alcancar o alvo");
+        }
+
+        // Reavalia o MDP se não tem objetivo ou se chegou com sucesso (< 0.30m)
+        if (!tem_objetivo_ || dist_objetivo < 0.30) {
             salvarMapaTexto();
 
             if (!selecionarProximaFronteira()) {
-                finalizarExploracao("Todas as fronteiras acessiveis foram cobertas antes do prazo limite.");
+                finalizarExploracao("Todas as fronteiras acessiveis foram cobertas (restantes na blacklist).");
                 return;
             }
         }
