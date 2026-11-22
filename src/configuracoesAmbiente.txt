@@ -1,0 +1,22 @@
+//No terminal 1
+
+export TURTLEBOT3_MODEL=waffle
+
+cd .gazebo/models/bookstore/
+
+export GAZEBO_MODEL_PATH=/home/acpj/.gazebo/models/bookstore/models/
+
+gazebo bookstore.world
+
+
+//No terminal 2
+
+//Compilar o sistema
+cd ~/ros2_ws
+colcon build --packages-select WorldAntonio
+source ~/ros2_ws/install/setup.bash
+
+//Para executar
+//source /opt/ros/humble/setup.bash
+//source ~/ros2_ws/install/setup.bash
+ros2 run WorldAntonio explorer_node
