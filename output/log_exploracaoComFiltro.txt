@@ -1,0 +1,192 @@
+[2026-11-21 16:49:39] INICIO DA EXPLORACAO - Sistema WorldAntonio iniciado. Prazo maximo: 20 min | Limite tentativas/fronteira: 2.
+[2026-11-21 16:49:39] DESVIO DE OBSTACULO: Obstaculo detectado a 0.195371m. Decisao: Girar para DIREITA na posicao (1.450498, 1.386962).
+[2026-11-21 16:49:44] DESVIO DE OBSTACULO: Obstaculo detectado a 0.391770m. Decisao: Girar para ESQUERDA na posicao (1.519848, 1.422251).
+[2026-11-21 16:49:46] DESVIO DE OBSTACULO: Obstaculo detectado a 0.442063m. Decisao: Girar para ESQUERDA na posicao (1.566450, 1.426509).
+[2026-11-21 16:49:46] BLACKLIST: Fronteira (0.250000, 1.050000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:49:48] DESVIO DE OBSTACULO: Obstaculo detectado a 0.448568m. Decisao: Girar para ESQUERDA na posicao (1.932814, 1.451264).
+[2026-11-21 16:49:52] DESVIO DE OBSTACULO: Obstaculo detectado a 0.432987m. Decisao: Girar para ESQUERDA na posicao (2.572867, 1.453070).
+[2026-11-21 16:49:57] DESVIO DE OBSTACULO: Obstaculo detectado a 0.445885m. Decisao: Girar para ESQUERDA na posicao (2.684150, 1.868404).
+[2026-11-21 16:50:00] DESVIO DE OBSTACULO: Obstaculo detectado a 0.447504m. Decisao: Girar para ESQUERDA na posicao (2.660304, 1.910743).
+[2026-11-21 16:50:00] BLACKLIST: Fronteira (1.950000, 4.950000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:50:08] DESVIO DE OBSTACULO: Obstaculo detectado a 0.432230m. Decisao: Girar para ESQUERDA na posicao (2.938906, 1.522005).
+[2026-11-21 16:50:10] DESVIO DE OBSTACULO: Obstaculo detectado a 0.429207m. Decisao: Girar para ESQUERDA na posicao (3.222286, 1.484406).
+[2026-11-21 16:50:10] BLACKLIST: Fronteira (5.850000, 0.350000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:50:12] DESVIO DE OBSTACULO: Obstaculo detectado a 0.446739m. Decisao: Girar para ESQUERDA na posicao (3.274635, 1.473220).
+[2026-11-21 16:50:14] DESVIO DE OBSTACULO: Obstaculo detectado a 0.423844m. Decisao: Girar para ESQUERDA na posicao (3.514747, 1.461405).
+[2026-11-21 16:50:45] DESVIO DE OBSTACULO: Obstaculo detectado a 0.420332m. Decisao: Girar para ESQUERDA na posicao (4.394967, 0.476226).
+[2026-11-21 16:50:48] DESVIO DE OBSTACULO: Obstaculo detectado a 0.303664m. Decisao: Girar para ESQUERDA na posicao (4.310865, 0.453853).
+[2026-11-21 16:50:48] BLACKLIST: Fronteira (0.850000, 0.450000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:50:56] DESVIO DE OBSTACULO: Obstaculo detectado a 0.439895m. Decisao: Girar para ESQUERDA na posicao (3.637992, -0.921128).
+[2026-11-21 16:50:58] DESVIO DE OBSTACULO: Obstaculo detectado a 0.404335m. Decisao: Girar para ESQUERDA na posicao (3.614386, -0.993024).
+[2026-11-21 16:51:00] DESVIO DE OBSTACULO: Obstaculo detectado a 0.391715m. Decisao: Girar para ESQUERDA na posicao (3.585761, -1.086985).
+[2026-11-21 16:51:02] DESVIO DE OBSTACULO: Obstaculo detectado a 0.430252m. Decisao: Girar para ESQUERDA na posicao (3.568122, -1.146691).
+[2026-11-21 16:51:02] BLACKLIST: Fronteira (2.950000, -2.050000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:51:04] DESVIO DE OBSTACULO: Obstaculo detectado a 0.430623m. Decisao: Girar para ESQUERDA na posicao (3.560156, -1.189617).
+[2026-11-21 16:51:06] DESVIO DE OBSTACULO: Obstaculo detectado a 0.409425m. Decisao: Girar para ESQUERDA na posicao (3.553523, -1.231367).
+[2026-11-21 16:51:06] BLACKLIST: Fronteira (0.150000, -0.750000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:51:07] DESVIO DE OBSTACULO: Obstaculo detectado a 0.407697m. Decisao: Girar para ESQUERDA na posicao (3.546354, -1.272534).
+[2026-11-21 16:51:16] DESVIO DE OBSTACULO: Obstaculo detectado a 0.430962m. Decisao: Girar para DIREITA na posicao (4.175941, -2.893963).
+[2026-11-21 16:52:20] DESVIO DE OBSTACULO: Obstaculo detectado a 0.441458m. Decisao: Girar para DIREITA na posicao (-5.574667, -2.018821).
+[2026-11-21 16:52:21] DESVIO DE OBSTACULO: Obstaculo detectado a 0.439679m. Decisao: Girar para DIREITA na posicao (-5.578002, -2.013785).
+[2026-11-21 16:52:21] DESVIO DE OBSTACULO: Obstaculo detectado a 0.449187m. Decisao: Girar para DIREITA na posicao (-5.574374, -2.011953).
+[2026-11-21 16:52:21] BLACKLIST: Fronteira (-5.050000, -5.650000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:52:24] DESVIO DE OBSTACULO: Obstaculo detectado a 0.422891m. Decisao: Girar para DIREITA na posicao (-5.872991, -2.017848).
+[2026-11-21 16:52:26] DESVIO DE OBSTACULO: Obstaculo detectado a 0.407177m. Decisao: Girar para DIREITA na posicao (-6.127420, -2.033464).
+[2026-11-21 16:52:26] BLACKLIST: Fronteira (-7.150000, -2.450000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:52:28] DESVIO DE OBSTACULO: Obstaculo detectado a 0.440841m. Decisao: Girar para DIREITA na posicao (-6.223202, -2.031276).
+[2026-11-21 16:52:30] DESVIO DE OBSTACULO: Obstaculo detectado a 0.407915m. Decisao: Girar para DIREITA na posicao (-6.288690, -2.024791).
+[2026-11-21 16:52:30] BLACKLIST: Fronteira (-4.650000, -6.050000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:52:32] DESVIO DE OBSTACULO: Obstaculo detectado a 0.389725m. Decisao: Girar para DIREITA na posicao (-6.355519, -2.022690).
+[2026-11-21 16:52:44] DESVIO DE OBSTACULO: Obstaculo detectado a 0.436409m. Decisao: Girar para ESQUERDA na posicao (-5.329630, -1.072244).
+[2026-11-21 16:52:46] DESVIO DE OBSTACULO: Obstaculo detectado a 0.409298m. Decisao: Girar para ESQUERDA na posicao (-5.274114, -1.030585).
+[2026-11-21 16:52:50] DESVIO DE OBSTACULO: Obstaculo detectado a 0.426128m. Decisao: Girar para ESQUERDA na posicao (-4.921346, -0.303877).
+[2026-11-21 16:52:52] DESVIO DE OBSTACULO: Obstaculo detectado a 0.424857m. Decisao: Girar para ESQUERDA na posicao (-4.916280, -0.083017).
+[2026-11-21 16:52:53] DESVIO DE OBSTACULO: Obstaculo detectado a 0.395972m. Decisao: Girar para ESQUERDA na posicao (-4.924331, -0.041146).
+[2026-11-21 16:52:53] BLACKLIST: Fronteira (-3.650000, 1.850000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:52:57] DESVIO DE OBSTACULO: Obstaculo detectado a 0.386461m. Decisao: Girar para ESQUERDA na posicao (-5.206880, 0.652733).
+[2026-11-21 16:53:08] DESVIO DE OBSTACULO: Obstaculo detectado a 0.442525m. Decisao: Girar para DIREITA na posicao (-4.988379, -0.518186).
+[2026-11-21 16:53:08] BLACKLIST: Fronteira (-2.950000, -6.150000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:53:12] DESVIO DE OBSTACULO: Obstaculo detectado a 0.340262m. Decisao: Girar para DIREITA na posicao (-4.989432, -0.592901).
+[2026-11-21 16:53:20] DESVIO DE OBSTACULO: Obstaculo detectado a 0.427043m. Decisao: Girar para DIREITA na posicao (-6.089493, -1.890823).
+[2026-11-21 16:53:22] DESVIO DE OBSTACULO: Obstaculo detectado a 0.421099m. Decisao: Girar para DIREITA na posicao (-6.170991, -1.944719).
+[2026-11-21 16:53:22] BLACKLIST: Fronteira (-6.750000, -2.650000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:53:59] DESVIO DE OBSTACULO: Obstaculo detectado a 0.446031m. Decisao: Girar para ESQUERDA na posicao (-5.808287, 4.351780).
+[2026-11-21 16:54:01] DESVIO DE OBSTACULO: Obstaculo detectado a 0.394798m. Decisao: Girar para ESQUERDA na posicao (-5.707691, 4.374468).
+[2026-11-21 16:54:06] DESVIO DE OBSTACULO: Obstaculo detectado a 0.437482m. Decisao: Girar para ESQUERDA na posicao (-5.053308, 4.845366).
+[2026-11-21 16:54:09] DESVIO DE OBSTACULO: Obstaculo detectado a 0.361522m. Decisao: Girar para ESQUERDA na posicao (-5.024327, 4.895788).
+[2026-11-21 16:54:09] BLACKLIST: Fronteira (-0.950000, 3.950000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:54:11] DESVIO DE OBSTACULO: Obstaculo detectado a 0.331647m. Decisao: Girar para ESQUERDA na posicao (-5.009078, 4.943619).
+[2026-11-21 16:54:13] DESVIO DE OBSTACULO: Obstaculo detectado a 0.257283m. Decisao: Girar para ESQUERDA na posicao (-4.987315, 5.012997).
+[2026-11-21 16:54:14] DESVIO DE OBSTACULO: Obstaculo detectado a 0.231579m. Decisao: Girar para ESQUERDA na posicao (-4.956605, 5.060560).
+[2026-11-21 16:54:16] DESVIO DE OBSTACULO: Obstaculo detectado a 0.158063m. Decisao: Girar para ESQUERDA na posicao (-4.925635, 5.110041).
+[2026-11-21 16:54:18] DESVIO DE OBSTACULO: Obstaculo detectado a 0.171148m. Decisao: Girar para ESQUERDA na posicao (-4.928646, 5.121583).
+[2026-11-21 16:54:18] BLACKLIST: Fronteira (-1.550000, 6.150000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:54:19] DESVIO DE OBSTACULO: Obstaculo detectado a 0.186685m. Decisao: Girar para ESQUERDA na posicao (-4.928666, 5.116470).
+[2026-11-21 16:54:19] BLACKLIST: Fronteira (-1.450000, 5.750000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:54:21] DESVIO DE OBSTACULO: Obstaculo detectado a 0.171907m. Decisao: Girar para ESQUERDA na posicao (-4.925959, 5.130584).
+[2026-11-21 16:54:23] DESVIO DE OBSTACULO: Obstaculo detectado a 0.178767m. Decisao: Girar para ESQUERDA na posicao (-4.927915, 5.138075).
+[2026-11-21 16:54:25] DESVIO DE OBSTACULO: Obstaculo detectado a 0.170595m. Decisao: Girar para ESQUERDA na posicao (-4.924447, 5.155123).
+[2026-11-21 16:54:25] BLACKLIST: Fronteira (-1.450000, 4.450000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:54:27] DESVIO DE OBSTACULO: Obstaculo detectado a 0.169800m. Decisao: Girar para ESQUERDA na posicao (-4.924616, 5.162173).
+[2026-11-21 16:54:29] DESVIO DE OBSTACULO: Obstaculo detectado a 0.182594m. Decisao: Girar para ESQUERDA na posicao (-4.924297, 5.172174).
+[2026-11-21 16:54:29] BLACKLIST: Fronteira (-1.550000, 4.050000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:54:31] DESVIO DE OBSTACULO: Obstaculo detectado a 0.198748m. Decisao: Girar para ESQUERDA na posicao (-4.902696, 5.225861).
+[2026-11-21 16:54:31] BLACKLIST: Fronteira (-1.650000, 6.550000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:54:33] DESVIO DE OBSTACULO: Obstaculo detectado a 0.202121m. Decisao: Girar para ESQUERDA na posicao (-4.866434, 5.250444).
+[2026-11-21 16:54:36] DESVIO DE OBSTACULO: Obstaculo detectado a 0.186558m. Decisao: Girar para ESQUERDA na posicao (-4.831347, 5.259973).
+[2026-11-21 16:54:37] DESVIO DE OBSTACULO: Obstaculo detectado a 0.205636m. Decisao: Girar para ESQUERDA na posicao (-4.825319, 5.264800).
+[2026-11-21 16:54:37] BLACKLIST: Fronteira (0.050000, 4.650000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:54:38] DESVIO DE OBSTACULO: Obstaculo detectado a 0.221289m. Decisao: Girar para ESQUERDA na posicao (-4.800908, 5.267928).
+[2026-11-21 16:54:40] DESVIO DE OBSTACULO: Obstaculo detectado a 0.447630m. Decisao: Girar para ESQUERDA na posicao (-4.801778, 5.275880).
+[2026-11-21 16:54:40] DESVIO DE OBSTACULO: Obstaculo detectado a 0.190360m. Decisao: Girar para ESQUERDA na posicao (-4.791459, 5.269844).
+[2026-11-21 16:54:40] BLACKLIST: Fronteira (-1.250000, 5.050000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:54:41] DESVIO DE OBSTACULO: Obstaculo detectado a 0.448076m. Decisao: Girar para ESQUERDA na posicao (-4.788588, 5.280605).
+[2026-11-21 16:54:41] BLACKLIST: Fronteira (-2.550000, 1.750000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:54:43] DESVIO DE OBSTACULO: Obstaculo detectado a 0.448154m. Decisao: Girar para ESQUERDA na posicao (-4.795244, 5.285369).
+[2026-11-21 16:54:43] BLACKLIST: Fronteira (-1.250000, 5.650000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:54:44] DESVIO DE OBSTACULO: Obstaculo detectado a 0.448600m. Decisao: Girar para ESQUERDA na posicao (-4.790342, 5.293088).
+[2026-11-21 16:54:44] BLACKLIST: Fronteira (-1.250000, 4.850000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:54:46] DESVIO DE OBSTACULO: Obstaculo detectado a 0.449141m. Decisao: Girar para ESQUERDA na posicao (-4.774128, 5.278009).
+[2026-11-21 16:54:46] BLACKLIST: Fronteira (-0.550000, 4.350000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:54:49] DESVIO DE OBSTACULO: Obstaculo detectado a 0.446349m. Decisao: Girar para ESQUERDA na posicao (-4.782570, 5.289324).
+[2026-11-21 16:54:50] DESVIO DE OBSTACULO: Obstaculo detectado a 0.448169m. Decisao: Girar para ESQUERDA na posicao (-4.780660, 5.297403).
+[2026-11-21 16:54:50] DESVIO DE OBSTACULO: Obstaculo detectado a 0.440529m. Decisao: Girar para ESQUERDA na posicao (-4.763586, 5.288778).
+[2026-11-21 16:54:54] DESVIO DE OBSTACULO: Obstaculo detectado a 0.394461m. Decisao: Girar para ESQUERDA na posicao (-4.726512, 5.295436).
+[2026-11-21 16:54:54] BLACKLIST: Fronteira (-3.050000, 1.550000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:54:56] DESVIO DE OBSTACULO: Obstaculo detectado a 0.361434m. Decisao: Girar para ESQUERDA na posicao (-4.655884, 5.301482).
+[2026-11-21 16:54:56] BLACKLIST: Fronteira (-2.050000, 1.650000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:54:59] DESVIO DE OBSTACULO: Obstaculo detectado a 0.323894m. Decisao: Girar para ESQUERDA na posicao (-4.601605, 5.300262).
+[2026-11-21 16:55:01] DESVIO DE OBSTACULO: Obstaculo detectado a 0.269337m. Decisao: Girar para ESQUERDA na posicao (-4.551195, 5.282910).
+[2026-11-21 16:55:01] BLACKLIST: Fronteira (-2.150000, 2.450000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:55:17] BLACKLIST: Fronteira (-1.050000, 4.650000) descartada permanentemente apos 2 tentativas (tempo limite excedido para alcancar o alvo).
+[2026-11-21 16:55:36] DESVIO DE OBSTACULO: Obstaculo detectado a 0.443600m. Decisao: Girar para DIREITA na posicao (0.365071, 6.512474).
+[2026-11-21 16:55:36] BLACKLIST: Fronteira (-0.350000, -6.450000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:55:38] DESVIO DE OBSTACULO: Obstaculo detectado a 0.428306m. Decisao: Girar para DIREITA na posicao (0.347446, 6.443020).
+[2026-11-21 16:55:40] DESVIO DE OBSTACULO: Obstaculo detectado a 0.420754m. Decisao: Girar para DIREITA na posicao (0.310773, 6.370463).
+[2026-11-21 16:55:40] BLACKLIST: Fronteira (1.950000, 4.350000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:55:42] DESVIO DE OBSTACULO: Obstaculo detectado a 0.429219m. Decisao: Girar para DIREITA na posicao (0.286533, 6.313062).
+[2026-11-21 16:55:42] BLACKLIST: Fronteira (-0.750000, -6.350000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:55:44] DESVIO DE OBSTACULO: Obstaculo detectado a 0.399214m. Decisao: Girar para DIREITA na posicao (0.205101, 6.168876).
+[2026-11-21 16:55:46] DESVIO DE OBSTACULO: Obstaculo detectado a 0.427555m. Decisao: Girar para DIREITA na posicao (0.126958, 6.038515).
+[2026-11-21 16:55:46] BLACKLIST: Fronteira (-2.350000, -6.150000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:55:58] DESVIO DE OBSTACULO: Obstaculo detectado a 0.444511m. Decisao: Girar para DIREITA na posicao (-1.334007, 3.958505).
+[2026-11-21 16:56:00] DESVIO DE OBSTACULO: Obstaculo detectado a 0.422308m. Decisao: Girar para DIREITA na posicao (-1.391489, 3.899027).
+[2026-11-21 16:56:00] BLACKLIST: Fronteira (-6.650000, -3.750000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:56:02] DESVIO DE OBSTACULO: Obstaculo detectado a 0.447395m. Decisao: Girar para DIREITA na posicao (-1.447979, 3.858877).
+[2026-11-21 16:56:04] DESVIO DE OBSTACULO: Obstaculo detectado a 0.438112m. Decisao: Girar para DIREITA na posicao (-1.494787, 3.852995).
+[2026-11-21 16:56:04] BLACKLIST: Fronteira (-6.750000, -4.150000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:56:06] DESVIO DE OBSTACULO: Obstaculo detectado a 0.440022m. Decisao: Girar para DIREITA na posicao (-1.512540, 3.850047).
+[2026-11-21 16:56:07] DESVIO DE OBSTACULO: Obstaculo detectado a 0.429727m. Decisao: Girar para DIREITA na posicao (-1.530250, 3.847121).
+[2026-11-21 16:56:07] BLACKLIST: Fronteira (-1.650000, -6.150000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:56:09] DESVIO DE OBSTACULO: Obstaculo detectado a 0.447619m. Decisao: Girar para DIREITA na posicao (-1.547770, 3.846071).
+[2026-11-21 16:56:10] DESVIO DE OBSTACULO: Obstaculo detectado a 0.414119m. Decisao: Girar para DIREITA na posicao (-1.578295, 3.841842).
+[2026-11-21 16:56:10] BLACKLIST: Fronteira (-6.650000, -3.150000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:56:12] DESVIO DE OBSTACULO: Obstaculo detectado a 0.435514m. Decisao: Girar para DIREITA na posicao (-1.607398, 3.839733).
+[2026-11-21 16:56:13] DESVIO DE OBSTACULO: Obstaculo detectado a 0.439667m. Decisao: Girar para DIREITA na posicao (-1.627287, 3.837830).
+[2026-11-21 16:56:13] BLACKLIST: Fronteira (-0.150000, -6.650000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:56:15] DESVIO DE OBSTACULO: Obstaculo detectado a 0.442483m. Decisao: Girar para DIREITA na posicao (-1.644774, 3.837828).
+[2026-11-21 16:56:15] BLACKLIST: Fronteira (1.450000, -5.850000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:56:16] DESVIO DE OBSTACULO: Obstaculo detectado a 0.421025m. Decisao: Girar para DIREITA na posicao (-1.662208, 3.836137).
+[2026-11-21 16:56:16] BLACKLIST: Fronteira (-5.450000, -5.750000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:56:17] DESVIO DE OBSTACULO: Obstaculo detectado a 0.426810m. Decisao: Girar para DIREITA na posicao (-1.705422, 3.829860).
+[2026-11-21 16:56:19] DESVIO DE OBSTACULO: Obstaculo detectado a 0.430469m. Decisao: Girar para DIREITA na posicao (-1.745469, 3.826377).
+[2026-11-21 16:56:19] BLACKLIST: Fronteira (-4.050000, -6.250000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:56:21] DESVIO DE OBSTACULO: Obstaculo detectado a 0.442851m. Decisao: Girar para DIREITA na posicao (-1.776341, 3.825095).
+[2026-11-21 16:56:23] DESVIO DE OBSTACULO: Obstaculo detectado a 0.406446m. Decisao: Girar para DIREITA na posicao (-1.838598, 3.824774).
+[2026-11-21 16:56:23] BLACKLIST: Fronteira (2.550000, -5.550000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:56:25] DESVIO DE OBSTACULO: Obstaculo detectado a 0.423850m. Decisao: Girar para DIREITA na posicao (-1.900617, 3.824614).
+[2026-11-21 16:56:25] BLACKLIST: Fronteira (0.850000, -6.750000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:56:27] DESVIO DE OBSTACULO: Obstaculo detectado a 0.422730m. Decisao: Girar para DIREITA na posicao (-1.938209, 3.822649).
+[2026-11-21 16:56:29] DESVIO DE OBSTACULO: Obstaculo detectado a 0.391144m. Decisao: Girar para DIREITA na posicao (-2.000942, 3.820813).
+[2026-11-21 16:56:29] BLACKLIST: Fronteira (-7.150000, -4.650000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:56:31] DESVIO DE OBSTACULO: Obstaculo detectado a 0.426722m. Decisao: Girar para DIREITA na posicao (-2.067576, 3.823818).
+[2026-11-21 16:56:31] BLACKLIST: Fronteira (-3.350000, -6.250000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:56:33] DESVIO DE OBSTACULO: Obstaculo detectado a 0.436422m. Decisao: Girar para DIREITA na posicao (-2.121244, 3.826031).
+[2026-11-21 16:56:33] BLACKLIST: Fronteira (3.150000, -5.550000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:56:35] DESVIO DE OBSTACULO: Obstaculo detectado a 0.425556m. Decisao: Girar para DIREITA na posicao (-2.158050, 3.824541).
+[2026-11-21 16:56:35] BLACKLIST: Fronteira (-2.950000, -5.850000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:56:37] DESVIO DE OBSTACULO: Obstaculo detectado a 0.401795m. Decisao: Girar para DIREITA na posicao (-2.222425, 3.823376).
+[2026-11-21 16:56:38] DESVIO DE OBSTACULO: Obstaculo detectado a 0.424134m. Decisao: Girar para DIREITA na posicao (-2.257695, 3.823591).
+[2026-11-21 16:56:40] DESVIO DE OBSTACULO: Obstaculo detectado a 0.442673m. Decisao: Girar para DIREITA na posicao (-2.309818, 3.825376).
+[2026-11-21 16:56:40] BLACKLIST: Fronteira (-4.550000, -5.650000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:56:42] DESVIO DE OBSTACULO: Obstaculo detectado a 0.448000m. Decisao: Girar para DIREITA na posicao (-2.334902, 3.826310).
+[2026-11-21 16:56:42] BLACKLIST: Fronteira (0.150000, -6.750000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:56:43] DESVIO DE OBSTACULO: Obstaculo detectado a 0.418728m. Decisao: Girar para DIREITA na posicao (-2.365386, 3.825440).
+[2026-11-21 16:56:43] BLACKLIST: Fronteira (1.050000, -5.850000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:56:45] DESVIO DE OBSTACULO: Obstaculo detectado a 0.432430m. Decisao: Girar para DIREITA na posicao (-2.387049, 3.824982).
+[2026-11-21 16:56:45] BLACKLIST: Fronteira (0.250000, -6.750000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:56:46] DESVIO DE OBSTACULO: Obstaculo detectado a 0.397709m. Decisao: Girar para DIREITA na posicao (-2.418448, 3.822210).
+[2026-11-21 16:56:48] DESVIO DE OBSTACULO: Obstaculo detectado a 0.419881m. Decisao: Girar para DIREITA na posicao (-2.466647, 3.822775).
+[2026-11-21 16:56:48] BLACKLIST: Fronteira (5.550000, -6.250000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:56:49] DESVIO DE OBSTACULO: Obstaculo detectado a 0.448685m. Decisao: Girar para DIREITA na posicao (-2.491550, 3.824281).
+[2026-11-21 16:56:49] BLACKLIST: Fronteira (1.250000, -6.650000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:56:51] DESVIO DE OBSTACULO: Obstaculo detectado a 0.412886m. Decisao: Girar para DIREITA na posicao (-2.520187, 3.822903).
+[2026-11-21 16:56:52] DESVIO DE OBSTACULO: Obstaculo detectado a 0.432488m. Decisao: Girar para DIREITA na posicao (-2.542656, 3.822002).
+[2026-11-21 16:56:52] BLACKLIST: Fronteira (-1.250000, -6.150000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:56:54] DESVIO DE OBSTACULO: Obstaculo detectado a 0.438924m. Decisao: Girar para DIREITA na posicao (-2.571229, 3.820204).
+[2026-11-21 16:56:54] BLACKLIST: Fronteira (6.650000, -5.550000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:56:56] DESVIO DE OBSTACULO: Obstaculo detectado a 0.404350m. Decisao: Girar para DIREITA na posicao (-2.636364, 3.818930).
+[2026-11-21 16:56:56] BLACKLIST: Fronteira (4.650000, -6.450000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:56:58] DESVIO DE OBSTACULO: Obstaculo detectado a 0.403446m. Decisao: Girar para DIREITA na posicao (-2.713960, 3.821026).
+[2026-11-21 16:56:58] BLACKLIST: Fronteira (3.750000, -6.750000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:57:00] DESVIO DE OBSTACULO: Obstaculo detectado a 0.425457m. Decisao: Girar para DIREITA na posicao (-2.779714, 3.821408).
+[2026-11-21 16:57:02] DESVIO DE OBSTACULO: Obstaculo detectado a 0.402169m. Decisao: Girar para DIREITA na posicao (-2.822095, 3.819058).
+[2026-11-21 16:57:02] BLACKLIST: Fronteira (2.850000, -5.950000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:57:05] DESVIO DE OBSTACULO: Obstaculo detectado a 0.381965m. Decisao: Girar para DIREITA na posicao (-2.896395, 3.819751).
+[2026-11-21 16:57:05] BLACKLIST: Fronteira (3.250000, -6.750000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:57:07] DESVIO DE OBSTACULO: Obstaculo detectado a 0.380280m. Decisao: Girar para DIREITA na posicao (-2.973860, 3.819393).
+[2026-11-21 16:57:07] BLACKLIST: Fronteira (5.150000, -6.450000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:57:09] DESVIO DE OBSTACULO: Obstaculo detectado a 0.418490m. Decisao: Girar para DIREITA na posicao (-3.039625, 3.821222).
+[2026-11-21 16:57:11] DESVIO DE OBSTACULO: Obstaculo detectado a 0.396602m. Decisao: Girar para DIREITA na posicao (-3.098442, 3.819845).
+[2026-11-21 16:57:11] BLACKLIST: Fronteira (4.250000, -6.650000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:57:13] DESVIO DE OBSTACULO: Obstaculo detectado a 0.449436m. Decisao: Girar para DIREITA na posicao (-3.166010, 3.823482).
+[2026-11-21 16:57:15] DESVIO DE OBSTACULO: Obstaculo detectado a 0.396396m. Decisao: Girar para DIREITA na posicao (-3.235511, 3.823927).
+[2026-11-21 16:57:15] BLACKLIST: Fronteira (7.150000, -4.850000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:57:17] DESVIO DE OBSTACULO: Obstaculo detectado a 0.448345m. Decisao: Girar para DIREITA na posicao (-3.269499, 3.824632).
+[2026-11-21 16:57:17] BLACKLIST: Fronteira (6.850000, -5.250000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:57:19] DESVIO DE OBSTACULO: Obstaculo detectado a 0.421927m. Decisao: Girar para DIREITA na posicao (-3.333158, 3.826145).
+[2026-11-21 16:57:21] DESVIO DE OBSTACULO: Obstaculo detectado a 0.402113m. Decisao: Girar para DIREITA na posicao (-3.399459, 3.825150).
+[2026-11-21 16:57:21] BLACKLIST: Fronteira (2.850000, -6.750000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:57:23] DESVIO DE OBSTACULO: Obstaculo detectado a 0.428503m. Decisao: Girar para DIREITA na posicao (-3.433869, 3.825372).
+[2026-11-21 16:57:23] BLACKLIST: Fronteira (3.250000, -5.650000) descartada permanentemente apos 2 tentativas (caminho bloqueado por obstaculo).
+[2026-11-21 16:57:24] FIM DA EXPLORACAO - Todas as fronteiras acessiveis foram cobertas (restantes na blacklist).
