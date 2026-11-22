@@ -26,3 +26,10 @@ ros2 run WorldAntonio explorer_node
 //No terminal 3
 //Para gerar o arquivo PNG a partir de um arquivo TXT
 python3 ~/ros2_ws/src/WorldAntonio/output/visualizar_mapa.py
+
+
+//Execucao do no de conversao do mapa em TXT para YAML e PNG
+ros2 run WorldAntonio map_converter_node
+
+//Execucao da verificacao das coordenadas livres
+python3 /home/acpj/ros2_ws/src/WorldAntonio/src/check_empty_spaces.py
