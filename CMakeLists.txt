@@ -14,8 +14,8 @@ endif()
 # Localiza as dependências do ROS 2
 find_package(ament_cmake REQUIRED)
 find_package(rclcpp REQUIRED)
-find_package(sensor_msgs REQUIRED)
 find_package(nav_msgs REQUIRED)
+find_package(sensor_msgs REQUIRED)
 find_package(geometry_msgs REQUIRED)
 find_package(tf2 REQUIRED)
 find_package(tf2_ros REQUIRED)
@@ -28,8 +28,8 @@ add_executable(explorer_node src/explorer_node.cpp)
 
 ament_target_dependencies(explorer_node
   rclcpp
-  sensor_msgs
   nav_msgs
+  sensor_msgs
   geometry_msgs
   tf2
   tf2_ros
@@ -46,11 +46,27 @@ ament_target_dependencies(map_converter_node
 )
 
 # =========================================================================
+# EXECUTÁVEL 3: Nó Navegador por Lista de Coordenadas (waypoint_navigator_node)
+# =========================================================================
+add_executable(waypoint_navigator_node src/waypoint_navigator_node.cpp)
+
+ament_target_dependencies(waypoint_navigator_node
+  rclcpp
+  nav_msgs
+  sensor_msgs
+  geometry_msgs
+  tf2
+  tf2_ros
+  tf2_geometry_msgs
+)
+
+# =========================================================================
 # INSTALAÇÃO DOS EXECUTÁVEIS NO WORKSPACE
 # =========================================================================
 install(TARGETS
   explorer_node
   map_converter_node
+  waypoint_navigator_node
   DESTINATION lib/${PROJECT_NAME}
 )
 
