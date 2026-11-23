@@ -10,7 +10,8 @@ arquivo_saida = os.path.join(pasta_output, "coordenadas_livres.txt")
 resolucao = 0.10
 origem_x = -12.5
 origem_y = -12.5
-raio_cel = 3  # 3 células = 0.30 m de folga ao redor do robô
+raio_cel = 3               # 3 células = 0.30 m de folga ao redor do robô
+ESPACAMENTO_MINIMO_M = 1.0 # Distância mínima exigida entre coordenadas na lista final (metros)
 
 # 1. Carrega o mapa binário (0 = livre, 1 = obstáculo)
 mapa = np.loadtxt(arquivo_mapa, dtype=int)
@@ -28,22 +29,38 @@ for r in range(raio_cel, altura - raio_cel):
 
 pontos = np.array(candidatas, dtype=float)
 
-# 3. Ordena por proximidade (algoritmo do vizinho mais próximo a partir de (0.0, 0.0))
+# 3. Ordena por proximidade (vizinho mais próximo a partir de (0.0, 0.0))
+#    e filtra pontos que estejam a menos de ESPACAMENTO_MINIMO_M de algum ponto já escolhido
 ordenados = []
 if len(pontos) > 0:
     visitados = np.zeros(len(pontos), dtype=bool)
     ponto_atual = np.array([0.0, 0.0])
 
     for _ in range(len(pontos)):
-        # Calcula distância euclidiana de todos os pontos até o ponto atual
         diffs = pontos - ponto_atual
         dists = np.hypot(diffs[:, 0], diffs[:, 1])
         dists[visitados] = np.inf
 
         idx_prox = int(np.argmin(dists))
+        if np.isinf(dists[idx_prox]):
+            break
+
         visitados[idx_prox] = True
-        ponto_atual = pontos[idx_prox]
-        ordenados.append([float(ponto_atual[0]), float(ponto_atual[1])])
+        candidato = pontos[idx_prox]
+
+        # Verifica distância mínima contra todos os pontos já aceitos na lista final
+        if len(ordenados) == 0:
+            aceito = True
+        else:
+            aceitos_arr = np.array(ordenados, dtype=float)
+            dists_aceitos = np.hypot(aceitos_arr[:, 0] - candidato[0], aceitos_arr[:, 1] - candidato[1])
+            aceito = bool(np.all(dists_aceitos >= ESPACAMENTO_MINIMO_M))
+
+        if aceito:
+            ordenados.append([float(candidato[0]), float(candidato[1])])
+
+        # Avança o ponto de referência para o candidato avaliado
+        ponto_atual = candidato
 
 # 4. Grava o resultado em formato de lista no arquivo texto na pasta output
 with open(arquivo_saida, "w", encoding="utf-8") as f:
@@ -53,5 +70,5 @@ with open(arquivo_saida, "w", encoding="utf-8") as f:
         f.write(f"  [{coord[0]:.2f}, {coord[1]:.2f}]{virgula}\n")
     f.write("]\n")
 
-print(f"Total de coordenadas livres salvas: {len(ordenados)}")
+print(f"Total de coordenadas livres salvas (espacamento >= {ESPACAMENTO_MINIMO_M:.2f} m): {len(ordenados)}")
 print(f"Arquivo gerado em: {arquivo_saida}")
